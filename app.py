@@ -64,3 +64,9 @@ if last and last[0]==key:
 elif not run:
     st.info('Choose Scan market to refresh both lists.' if last else 'Choose a market and timeframe, then select Scan market.')
 st.caption('Yahoo Finance via yfinance · Prices may be delayed. The latest candle is estimated from regular market hours.')
+
+st.markdown(
+    '<div style="text-align:right;font-size:12px;color:#536B65;line-height:1.5;">'
+    'Gagan Sodhi/HTW Berlin/ Germany</div>',
+    unsafe_allow_html=True,
+)
