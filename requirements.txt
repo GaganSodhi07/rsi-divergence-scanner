@@ -1,0 +1,8 @@
+streamlit>=1.52,<2
+yfinance>=0.2.65,<2
+pandas>=2.2,<3
+numpy>=1.26,<3
+requests>=2.31
+lxml>=5
+xlsxwriter>=3.2
+tzdata
